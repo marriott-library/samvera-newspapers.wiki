@@ -1,5 +1,3 @@
-# Newspaper Models Acceptance Testing
-
 (For the sake of brevity, not all classes and metadata fields appear in the console examples.)
 
 ## Classes
